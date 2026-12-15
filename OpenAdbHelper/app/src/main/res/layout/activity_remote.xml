@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/remoteRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <SurfaceView
+        android:id="@+id/surfaceView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="center" />
+
+    <ProgressBar
+        android:id="@+id/pbLoading"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_gravity="center"
+        android:indeterminateTint="@color/accent" />
+
+    <!-- Live Stream Stats HUD -->
+    <TextView
+        android:id="@+id/tvStreamStats"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|start"
+        android:layout_marginStart="14dp"
+        android:layout_marginTop="28dp"
+        android:background="#AA141418"
+        android:elevation="9dp"
+        android:paddingStart="10dp"
+        android:paddingTop="4dp"
+        android:paddingEnd="10dp"
+        android:paddingBottom="4dp"
+        android:text="0 fps"
+        android:textColor="#81C784"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:visibility="gone" />
+
+    <!-- Floating Navigation Bar -->
+    <LinearLayout
+        android:id="@+id/floatingNavBar"
+        android:layout_width="wrap_content"
+        android:layout_height="48dp"
+        android:layout_gravity="top|end"
+        android:layout_marginTop="80dp"
+        android:layout_marginEnd="16dp"
+        android:background="@drawable/bg_floating_bar"
+        android:elevation="8dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp">
+
+        <ImageView
+            android:id="@+id/ivDragHandle"
+            android:layout_width="36dp"
+            android:layout_height="44dp"
+            android:padding="8dp"
+            android:src="@drawable/ic_drag_handle"
+            app:tint="#CCFFFFFF" />
+
+        <ImageView
+            android:id="@+id/btnNavPopOverlay"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:padding="8dp"
+            android:src="@drawable/ic_phone_stream"
+            android:visibility="gone"
+            app:tint="#4FC3F7" />
+
+        <ImageView
+            android:id="@+id/btnNavAppGrid"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:padding="8dp"
+            android:src="@drawable/ic_apps_grid"
+            app:tint="#81C784" />
+
+        <ImageView
+            android:id="@+id/btnNavPower"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:padding="8dp"
+            android:src="@drawable/ic_remote_power"
+            app:tint="@android:color/white" />
+
+        <ImageView
+            android:id="@+id/btnNavRecents"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:padding="8dp"
+            android:src="@drawable/ic_remote_recents"
+            app:tint="@android:color/white" />
+
+        <ImageView
+            android:id="@+id/btnNavHome"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:padding="8dp"
+            android:src="@drawable/ic_remote_home"
+            app:tint="@android:color/white" />
+
+        <ImageView
+            android:id="@+id/btnNavBack"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:padding="8dp"
+            android:src="@drawable/ic_remote_back"
+            app:tint="@android:color/white" />
+
+        <ImageView
+            android:id="@+id/btnNavClose"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:padding="8dp"
+            android:src="@drawable/ic_remote_close"
+            app:tint="#FF5252" />
+
+    </LinearLayout>
+
+    <!-- Bottom Navigation Bar (if selected in settings) -->
+    <LinearLayout
+        android:id="@+id/bottomNavBar"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_gravity="bottom"
+        android:background="#D0181818"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <ImageView
+            android:id="@+id/btnBottomBack"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?android:attr/selectableItemBackground"
+            android:padding="12dp"
+            android:src="@drawable/ic_remote_back"
+            app:tint="@android:color/white" />
+
+        <ImageView
+            android:id="@+id/btnBottomHome"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?android:attr/selectableItemBackground"
+            android:padding="12dp"
+            android:src="@drawable/ic_remote_home"
+            app:tint="@android:color/white" />
+
+        <ImageView
+            android:id="@+id/btnBottomRecents"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?android:attr/selectableItemBackground"
+            android:padding="12dp"
+            android:src="@drawable/ic_remote_recents"
+            app:tint="@android:color/white" />
+
+        <ImageView
+            android:id="@+id/btnBottomPower"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?android:attr/selectableItemBackground"
+            android:padding="12dp"
+            android:src="@drawable/ic_remote_power"
+            app:tint="@android:color/white" />
+
+        <ImageView
+            android:id="@+id/btnBottomClose"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?android:attr/selectableItemBackground"
+            android:padding="12dp"
+            android:src="@drawable/ic_remote_close"
+            app:tint="#FF5252" />
+
+    </LinearLayout>
+
+</FrameLayout>

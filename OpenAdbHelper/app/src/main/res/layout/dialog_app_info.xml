@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#1E1E1E">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- App Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingBottom="14dp">
+
+            <ImageView
+                android:id="@+id/ivAppInfoIcon"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:scaleType="fitCenter"
+                android:src="@android:drawable/sym_def_app_icon" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="14dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvAppInfoLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="#FFFFFF"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvAppInfoPkg"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="#AAAAAA"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/tvAppInfoDevice"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:textColor="?attr/colorPrimary"
+                    android:textSize="11sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginBottom="12dp"
+            android:background="#333333" />
+
+        <!-- Launch Mode -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Launch Mode"
+            android:textColor="#CCCCCC"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/rgLaunchMode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="12dp">
+
+            <RadioButton
+                android:id="@+id/rbModeFreeform"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="OS Freeform Window (Native Floating)"
+                android:textColor="#FFFFFF" />
+
+            <RadioButton
+                android:id="@+id/rbModeSystemOverlay"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="System Overlay (Samsung Floating)"
+                android:textColor="#FFFFFF" />
+
+            <RadioButton
+                android:id="@+id/rbModeOverlay"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Mini Desktop (Multi-Stream Workspace)"
+                android:textColor="#FFFFFF" />
+
+            <RadioButton
+                android:id="@+id/rbModeFullscreen"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Fullscreen Virtual Display"
+                android:textColor="#FFFFFF" />
+
+            <RadioButton
+                android:id="@+id/rbModePhone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Phone Screen (No Stream)"
+                android:textColor="#FFFFFF" />
+        </RadioGroup>
+
+        <!-- Display Preset -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Display Preset"
+            android:textColor="#CCCCCC"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spAppPreset"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="14dp"
+            android:backgroundTint="#AAAAAA" />
+
+        <!-- Full Resizing Enabled Switch -->
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/swFlexMode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Full Resizing Enabled (Free Resize)"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tvFlexHint"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:layout_marginBottom="16dp"
+            android:text="OFF locks aspect ratio to preset. ON allows free width &amp; height resizing."
+            android:textColor="#888888"
+            android:textSize="11sp" />
+
+        <!-- Primary Launch Button -->
+        <Button
+            android:id="@+id/btnAppLaunch"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:backgroundTint="#2196F3"
+            android:text="Save &amp; Launch App"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <!-- Secondary Device Actions -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"
+            android:text="App Management"
+            android:textColor="#999999"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnAppExtractApk"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Extract APK"
+                android:textAllCaps="false"
+                android:textColor="#CCCCCC"
+                android:textSize="12sp" />
+
+            <Button
+                android:id="@+id/btnAppClearData"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Clear Data"
+                android:textAllCaps="false"
+                android:textColor="#CCCCCC"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnAppDisable"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Disable"
+                android:textAllCaps="false"
+                android:textColor="#FFB74D"
+                android:textSize="12sp" />
+
+            <Button
+                android:id="@+id/btnAppEnable"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Enable"
+                android:textAllCaps="false"
+                android:textColor="#81C784"
+                android:textSize="12sp" />
+
+            <Button
+                android:id="@+id/btnAppUninstall"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Uninstall"
+                android:textAllCaps="false"
+                android:textColor="#E57373"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

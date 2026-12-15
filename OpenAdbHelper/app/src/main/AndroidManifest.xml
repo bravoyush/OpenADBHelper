@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="29" tools:ignore="ScopedStorage" />
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" tools:ignore="ScopedStorage" />
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    
+    <uses-feature android:name="android.hardware.usb.host" android:required="false" />
+
+    <application
+        android:name=".AdbHelperApplication"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.OpenAdbHelper"
+        android:resizeableActivity="true"
+        android:extractNativeLibs="true"
+        android:requestLegacyExternalStorage="true"
+        tools:targetApi="34">
+
+        <activity
+            android:name=".ui.ConnectActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustPan" />
+
+        <activity
+            android:name=".ui.RemoteActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+            android:screenOrientation="sensor"
+            android:theme="@style/Theme.OpenAdbHelper.Fullscreen" />
+
+        <activity
+            android:name=".ui.MultiWindowActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+            android:screenOrientation="sensor"
+            android:theme="@style/Theme.OpenAdbHelper.Fullscreen" />
+
+        <activity
+            android:name=".ui.FreeformStreamActivity"
+            android:exported="true"
+            android:resizeableActivity="true"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden"
+            android:theme="@style/Theme.OpenAdbHelper.Fullscreen" />
+
+        <activity
+            android:name=".ui.AppDrawerActivity"
+            android:exported="true"
+            android:label="App Drawer"
+            android:launchMode="singleTask"
+            android:taskAffinity="com.github.adbhelper.drawer"
+            android:excludeFromRecents="true"
+            android:windowSoftInputMode="adjustResize"
+            android:theme="@style/Theme.OpenAdbHelper.Drawer">
+            <intent-filter>
+                <action android:name="com.github.adbhelper.action.OPEN_APP_DRAWER" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="adbhelper" android:host="drawer" />
+            </intent-filter>
+        </activity>
+
+        <activity-alias
+            android:name=".ui.PhoneAppsDrawerShortcut"
+            android:exported="true"
+            android:icon="@drawable/ic_app_drawer_launcher"
+            android:label="App Drawer"
+            android:taskAffinity="com.github.adbhelper.drawer"
+            android:targetActivity=".ui.AppDrawerActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
+        <activity
+            android:name=".ui.StreamLaunchActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:taskAffinity="com.github.adbhelper.drawer"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:theme="@style/Theme.OpenAdbHelper.Drawer">
+            <intent-filter>
+                <action android:name="com.github.adbhelper.action.LAUNCH_APP_STREAM" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="adbhelper" android:host="stream" />
+            </intent-filter>
+        </activity>
+
+        <receiver
+            android:name=".engine.StreamControlReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.github.adbhelper.action.LAUNCH_APP_STREAM" />
+                <action android:name="com.github.adbhelper.action.STOP_STREAM" />
+                <action android:name="com.github.adbhelper.action.OPEN_APP_DRAWER" />
+                <action android:name="com.github.adbhelper.action.CONNECT_DEVICE" />
+            </intent-filter>
+        </receiver>
+
+        <provider
+            android:name=".engine.AdbHelperProvider"
+            android:authorities="com.github.adbhelper.provider"
+            android:exported="true" />
+
+        <service
+            android:name=".engine.OverlayStreamService"
+            android:exported="false" />
+
+    </application>
+
+</manifest>

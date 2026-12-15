@@ -1,0 +1,443 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <!-- Floating Window with slim 5dp touch border on sides/bottom -->
+    <LinearLayout
+        android:id="@+id/overlayCard"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_samsung_overlay"
+        android:clipToOutline="true"
+        android:elevation="0dp"
+        android:orientation="vertical"
+        android:paddingStart="5dp"
+        android:paddingEnd="5dp"
+        android:paddingBottom="5dp">
+
+        <!-- Top Edge Resize Strip -->
+        <View
+            android:id="@+id/overlayResizeEdgeTop"
+            android:layout_width="match_parent"
+            android:layout_height="6dp"
+            android:background="#00000000"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <!-- One UI Minimal Pill Header (Default) -->
+        <FrameLayout
+            android:id="@+id/overlayPillHeader"
+            android:layout_width="match_parent"
+            android:layout_height="20dp"
+            android:background="#232327">
+
+            <View
+                android:id="@+id/overlayPillBar"
+                android:layout_width="38dp"
+                android:layout_height="4dp"
+                android:layout_gravity="center"
+                android:background="#5C8DFF" />
+        </FrameLayout>
+
+        <!-- Traditional DeX Title Bar (Toggleable) -->
+        <LinearLayout
+            android:id="@+id/overlayHeader"
+            android:layout_width="match_parent"
+            android:layout_height="34dp"
+            android:background="#232327"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="2dp"
+            android:paddingEnd="2dp"
+            android:visibility="gone">
+
+            <View
+                android:id="@+id/overlayResizeGripTL"
+                android:layout_width="16dp"
+                android:layout_height="match_parent"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <ImageView
+                android:id="@+id/btnOverlayBack"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:background="?android:attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Back"
+                android:padding="4dp"
+                android:src="@drawable/ic_remote_back"
+                android:tint="#E0E0E0" />
+
+            <ImageView
+                android:id="@+id/ivOverlayIcon"
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_marginStart="2dp"
+                android:scaleType="fitCenter"
+                android:src="@android:drawable/sym_def_app_icon" />
+
+            <TextView
+                android:id="@+id/tvOverlayTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="#EFEFEF"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvOverlayFlexBadge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="4dp"
+                android:text="FLEX"
+                android:textColor="#4CAF50"
+                android:textSize="9sp"
+                android:textStyle="bold"
+                android:visibility="gone" />
+
+            <ImageView
+                android:id="@+id/btnOverlayToPill"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:background="?android:attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Minimal Pill Bar"
+                android:padding="4dp"
+                android:src="@drawable/ic_oneui_pill"
+                android:tint="#D0D0D0" />
+
+            <ImageView
+                android:id="@+id/btnOverlayScreenPower"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:background="?android:attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Toggle Phone Screen"
+                android:padding="4dp"
+                android:src="@drawable/ic_dex_screen_off"
+                android:tint="#D0D0D0" />
+
+            <ImageView
+                android:id="@+id/btnOverlaySnap"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:background="?android:attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Snap Window"
+                android:padding="4dp"
+                android:src="@drawable/ic_dex_snap"
+                android:tint="#D0D0D0" />
+
+            <TextView
+                android:id="@+id/btnOverlayMinimize"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:background="?android:attr/selectableItemBackgroundBorderless"
+                android:gravity="center"
+                android:text="—"
+                android:textColor="#E0E0E0"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <ImageView
+                android:id="@+id/btnOverlayMaximize"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:background="?android:attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Maximize or Restore"
+                android:padding="4dp"
+                android:src="@drawable/ic_dex_maximize"
+                android:tint="#E0E0E0" />
+
+            <ImageView
+                android:id="@+id/btnOverlayClose"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:background="?android:attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Close"
+                android:padding="4dp"
+                android:src="@drawable/ic_remote_close"
+                android:tint="#FF6B6B" />
+
+            <View
+                android:id="@+id/overlayResizeGripTR"
+                android:layout_width="16dp"
+                android:layout_height="match_parent"
+                android:clickable="true"
+                android:focusable="true" />
+        </LinearLayout>
+
+        <!-- Stream Content -->
+        <FrameLayout
+            android:id="@+id/overlayContent"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="#000000">
+
+            <TextureView
+                android:id="@+id/overlayTextureView"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_gravity="center" />
+
+            <ProgressBar
+                android:id="@+id/overlayProgress"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_gravity="center" />
+
+            <!-- Samsung One UI Pop-up Pill Menu (shown on tapping the top pill line) -->
+            <LinearLayout
+                android:id="@+id/overlayPillMenu"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_gravity="top|center_horizontal"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/bg_drawer_card"
+                android:elevation="6dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"
+                android:visibility="gone">
+
+                <ImageView
+                    android:id="@+id/btnPillToTraditional"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:background="?android:attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="Traditional Title Bar"
+                    android:padding="6dp"
+                    android:src="@drawable/ic_dex_traditional_bar"
+                    android:tint="#E0E0E0" />
+
+                <View
+                    android:layout_width="1dp"
+                    android:layout_height="18dp"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:background="#33FFFFFF" />
+
+                <ImageView
+                    android:id="@+id/btnPillBack"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:background="?android:attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="Back"
+                    android:padding="6dp"
+                    android:src="@drawable/ic_remote_back"
+                    android:tint="#E0E0E0" />
+
+                <ImageView
+                    android:id="@+id/btnPillScreenPower"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:background="?android:attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="Toggle Phone Screen"
+                    android:padding="6dp"
+                    android:src="@drawable/ic_dex_screen_off"
+                    android:tint="#E0E0E0" />
+
+                <ImageView
+                    android:id="@+id/btnPillSnap"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:background="?android:attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="Snap Window"
+                    android:padding="6dp"
+                    android:src="@drawable/ic_dex_snap"
+                    android:tint="#E0E0E0" />
+
+                <TextView
+                    android:id="@+id/btnPillMinimize"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:background="?android:attr/selectableItemBackgroundBorderless"
+                    android:gravity="center"
+                    android:text="—"
+                    android:textColor="#E0E0E0"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <ImageView
+                    android:id="@+id/btnPillMaximize"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:background="?android:attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="Maximize or Restore"
+                    android:padding="6dp"
+                    android:src="@drawable/ic_dex_maximize"
+                    android:tint="#E0E0E0" />
+
+                <ImageView
+                    android:id="@+id/btnPillClose"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:background="?android:attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="Close"
+                    android:padding="6dp"
+                    android:src="@drawable/ic_remote_close"
+                    android:tint="#FF6B6B" />
+            </LinearLayout>
+
+            <!-- Dead-Center Wake Up & Unlock Overlay -->
+            <LinearLayout
+                android:id="@+id/overlayLockPanel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_margin="16dp"
+                android:background="@drawable/bg_drawer_card"
+                android:gravity="center_horizontal"
+                android:minWidth="220dp"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/tvOverlayLockStatus"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="Phone is asleep or locked"
+                    android:textColor="#ECEFF1"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+
+                <Button
+                    android:id="@+id/btnOverlayWake"
+                    android:layout_width="wrap_content"
+                    android:layout_height="38dp"
+                    android:layout_marginTop="10dp"
+                    android:backgroundTint="#4CAF50"
+                    android:text="Wake Up Phone"
+                    android:textColor="#FFFFFF"
+                    android:textSize="12sp" />
+
+                <LinearLayout
+                    android:id="@+id/llOverlayPinRow"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:visibility="gone">
+
+                    <EditText
+                        android:id="@+id/etOverlayPin"
+                        android:layout_width="0dp"
+                        android:layout_height="38dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_drawer_search"
+                        android:hint="PIN / Password"
+                        android:imeOptions="actionDone"
+                        android:inputType="textPassword"
+                        android:maxLines="1"
+                        android:paddingStart="10dp"
+                        android:paddingEnd="10dp"
+                        android:textColor="#FFFFFF"
+                        android:textColorHint="#8A9CA0"
+                        android:textSize="12sp" />
+
+                    <Button
+                        android:id="@+id/btnOverlayUnlock"
+                        android:layout_width="wrap_content"
+                        android:layout_height="38dp"
+                        android:layout_marginStart="6dp"
+                        android:backgroundTint="#2196F3"
+                        android:text="Unlock"
+                        android:textColor="#FFFFFF"
+                        android:textSize="11sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Bottom-Left Corner Resize Grip (48dp touch target, rotated corner arc) -->
+            <FrameLayout
+                android:id="@+id/overlayResizeGripBL"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_gravity="bottom|start"
+                android:clickable="true"
+                android:focusable="true"
+                android:padding="4dp">
+
+                <View
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:layout_gravity="bottom|start"
+                    android:background="@drawable/bg_resize_corner"
+                    android:rotation="90" />
+            </FrameLayout>
+
+            <!-- Side Edge Resize Grips (Left, Right, Bottom) -->
+            <View
+                android:id="@+id/overlayResizeEdgeLeft"
+                android:layout_width="14dp"
+                android:layout_height="match_parent"
+                android:layout_gravity="start|center_vertical"
+                android:layout_marginTop="48dp"
+                android:layout_marginBottom="48dp"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <View
+                android:id="@+id/overlayResizeEdgeRight"
+                android:layout_width="14dp"
+                android:layout_height="match_parent"
+                android:layout_gravity="end|center_vertical"
+                android:layout_marginTop="48dp"
+                android:layout_marginBottom="48dp"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <View
+                android:id="@+id/overlayResizeEdgeBottom"
+                android:layout_width="match_parent"
+                android:layout_height="14dp"
+                android:layout_gravity="bottom|center_horizontal"
+                android:layout_marginStart="48dp"
+                android:layout_marginEnd="48dp"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <!-- Bottom-Right Corner Resize Grip (48dp touch target, sleek 18dp corner arc) -->
+            <FrameLayout
+                android:id="@+id/overlayResizeGrip"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_gravity="bottom|end"
+                android:clickable="true"
+                android:focusable="true"
+                android:padding="4dp">
+
+                <View
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:layout_gravity="bottom|end"
+                    android:background="@drawable/bg_resize_corner" />
+            </FrameLayout>
+        </FrameLayout>
+    </LinearLayout>
+
+    <!-- Minimized Pop-up Bubble -->
+    <FrameLayout
+        android:id="@+id/overlayBubble"
+        android:layout_width="54dp"
+        android:layout_height="54dp"
+        android:background="@drawable/bg_samsung_overlay"
+        android:elevation="0dp"
+        android:padding="10dp"
+        android:visibility="gone">
+
+        <ImageView
+            android:id="@+id/ivBubbleIcon"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitCenter"
+            android:src="@android:drawable/sym_def_app_icon" />
+    </FrameLayout>
+
+</FrameLayout>

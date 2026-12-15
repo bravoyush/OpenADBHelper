@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OpenADBHelper</string>
+    <string name="connect">Connect</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="pairing">Pair Device</string>
+    <string name="ip_hint">IP:Port (e.g. 192.168.1.100:5555)</string>
+    <string name="pair_code_hint">6-digit pairing code</string>
+    <string name="pair_port_hint">Pairing port (e.g. 38475)</string>
+    <string name="tab_overview">Overview</string>
+    <string name="tab_apps">Apps</string>
+    <string name="tab_files">Files</string>
+    <string name="tab_processes">Processes</string>
+    <string name="tab_display">Display</string>
+    <string name="tab_fastboot">Fastboot</string>
+    <string name="tab_terminal">Terminal</string>
+    
+    <string name="device_info">Device Info</string>
+    <string name="ram">RAM</string>
+    <string name="storage">Storage</string>
+    <string name="battery">Battery</string>
+    <string name="cpu">Processor</string>
+    
+    <string name="all_apps">All</string>
+    <string name="user_apps">User</string>
+    <string name="system_apps">System</string>
+    <string name="disabled_apps">Disabled</string>
+    
+    <string name="remote_control">Remote Control (Scrcpy)</string>
+    <string name="modify_dpi">Modify DPI</string>
+    <string name="modify_resolution">Resolution</string>
+    <string name="run_command">Run</string>
+    <string name="clear">Clear</string>
+    
+    <string name="resolution">Resolution</string>
+    <string name="bitrate">Bitrate</string>
+    <string name="aspect_ratio">Aspect Ratio</string>
+    <string name="navbar_position">Navigation Bar</string>
+    <string name="fullscreen">Fullscreen</string>
+    <string name="screen_off_control">Screen-off Control</string>
+    <string name="compatibility_mode">Compatibility Mode</string>
+    <string name="auto_adjust">Auto Adjust</string>
+    <string name="keep_original">Keep Original</string>
+    <string name="floating">Floating</string>
+    <string name="bottom">Bottom</string>
+    <string name="do_not_show">Do Not Show</string>
+    <string name="launch_remote">Connect</string>
+</resources>
