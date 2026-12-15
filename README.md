@@ -12,6 +12,14 @@ Normal users can download the latest APK directly from **[GitHub Releases](https
 | :---: | :---: | :---: |
 | ![Connect Screen](docs/screenshots/connect_screen.png) | ![QR Pairing](docs/screenshots/qr_pair.png) | ![App Drawer](docs/screenshots/app_drawer.png) |
 
+| Overview | Apps | Files |
+| :---: | :---: | :---: |
+| ![Overview](docs/screenshots/tab_overview.png) | ![Apps](docs/screenshots/tab_apps.png) | ![Files](docs/screenshots/tab_files.png) |
+
+| Processes | Display & Stream Settings |
+| :---: | :---: |
+| ![Processes](docs/screenshots/tab_processes.png) | ![Display](docs/screenshots/tab_display.png) |
+
 ## Features
 - **Wireless & USB-C ADB**: Pair via QR code, pairing code, mDNS discovery, IP:Port, or direct USB OTG, with multi-device switching.
 - **Scrcpy Mirroring & Per-App Streams**: Fullscreen virtual display, OS Freeform windows, Mini Desktop multi-stream, and floating System Overlay windows (`OverlayStreamService`).
