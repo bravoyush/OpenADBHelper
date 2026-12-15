@@ -8,9 +8,9 @@ Android-to-Android ADB & Scrcpy companion app for wireless/USB debugging, per-ap
 Normal users can download the latest APK directly from **[GitHub Releases](https://github.com/bravoyush/OpenADBHelper/releases)** (`open_adb_helper_v1.0.apk`) and install it on Android 5.0+ (API 21+).
 
 ## Screenshots
-| Connect & Theme Screen | Floating App Drawer |
-| :---: | :---: |
-| ![Connect Screen](docs/screenshots/connect_screen.png) | ![App Drawer](docs/screenshots/app_drawer.png) |
+| Connect & Theme Screen | QR Pairing | Floating App Drawer |
+| :---: | :---: | :---: |
+| ![Connect Screen](docs/screenshots/connect_screen.png) | ![QR Pairing](docs/screenshots/qr_pair.png) | ![App Drawer](docs/screenshots/app_drawer.png) |
 
 ## Features
 - **Wireless & USB-C ADB**: Pair via QR code, pairing code, mDNS discovery, IP:Port, or direct USB OTG, with multi-device switching.
