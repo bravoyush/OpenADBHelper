@@ -13,8 +13,8 @@
 Thumbs.db
 
 # Local tools, screenshots, and scratch folders
-gradle-8.7/
-screenshots/
-_local/
-Gimp Addon/
+/gradle-8.7/
+/screenshots/
+/_local/
+/Gimp Addon/
 *.log
