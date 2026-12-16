@@ -42,4 +42,8 @@ gradle assembleDebug
 This project is a **clean-room implementation** inspired by and referencing the original Chinese ADB Helper project by **didjdk**:
 - Original project: https://github.com/didjdk/adbhelper
 
-Additional features, UI redesigns, English localization, Scrcpy virtual-display app streaming, One UI / DeX overlay controls, themes, and multi-device support were built on top of that foundation.
+This clean-room implementation was created for two main reasons:
+1. **Language Accessibility**: The original app is only in Chinese, so this rebuild provides a full English UI.
+2. **Expanded Scrcpy Features**: Getting more capabilities out of `scrcpy`, especially custom display controls, per-app virtual-display streaming, One UI / DeX overlay windows, and the floating Phone App Drawer.
+
+Additional features, UI redesigns, themes, and multi-device support were built on top of that foundation.
