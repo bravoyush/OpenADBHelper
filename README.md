@@ -1,3 +1,5 @@
+![OpenADBHelper](docs/poster.png)
+
 # OpenADBHelper
 
 > **Status: Experimental / Beta** — This project is under active development. Many features (especially virtual-display app streaming, overlay resizing/snapping, and Android-version-specific workarounds) are still experimental and not yet fully stable on all devices.
