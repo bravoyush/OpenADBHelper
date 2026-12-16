@@ -33,7 +33,7 @@
                 style="@style/Widget.MaterialComponents.Button.OutlinedButton"
                 android:layout_width="wrap_content"
                 android:layout_height="36dp"
-                android:text="Theme"
+                android:text="@string/theme_button"
                 android:textSize="12sp"
                 app:cornerRadius="8dp" />
         </LinearLayout>
@@ -41,7 +41,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Connect to Android devices via Wi-Fi or USB OTG"
+            android:text="@string/connect_subtitle"
             android:textSize="13sp"
             android:textColor="@color/text_secondary"
             android:layout_marginTop="4dp"
@@ -58,7 +58,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Active Connections"
+                android:text="@string/active_connections"
                 android:textSize="14sp"
                 android:textStyle="bold"
                 android:textColor="?attr/colorPrimary"
@@ -89,7 +89,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Wireless &amp; USB Connection"
+                    android:text="@string/wireless_usb_connection"
                     android:textStyle="bold"
                     android:textSize="16sp"
                     android:textColor="?attr/colorPrimary"
@@ -132,7 +132,7 @@
                         android:layout_height="wrap_content"
                         android:minHeight="48dp"
                         android:layout_marginStart="8dp"
-                        android:text="Cancel"
+                        android:text="@string/cancel"
                         android:textColor="#FF5252"
                         android:visibility="gone"
                         app:cornerRadius="12dp" />
@@ -150,7 +150,7 @@
                         android:layout_height="wrap_content"
                         android:minHeight="44dp"
                         android:layout_weight="1"
-                        android:text="Pair with QR"
+                        android:text="@string/pair_with_qr"
                         android:maxLines="2"
                         android:ellipsize="end"
                         android:textSize="13sp"
@@ -165,7 +165,7 @@
                         android:layout_height="wrap_content"
                         android:minHeight="44dp"
                         android:layout_weight="1"
-                        android:text="Pair with Code"
+                        android:text="@string/pair_with_code"
                         android:maxLines="2"
                         android:ellipsize="end"
                         android:textSize="13sp"
@@ -183,7 +183,7 @@
                     android:layout_height="wrap_content"
                     android:minHeight="48dp"
                     android:layout_marginTop="8dp"
-                    android:text="Connect via USB-C (OTG)"
+                    android:text="@string/connect_via_usb"
                     android:maxLines="2"
                     android:ellipsize="end"
                     android:textColor="?attr/colorPrimary"
@@ -195,7 +195,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Recent / Discovered Devices"
+            android:text="@string/recent_discovered_devices"
             android:textSize="14sp"
             android:textColor="@color/text_secondary"
             android:layout_marginTop="4dp"

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OpenADBHelper</string>
+    <string name="connect">कनेक्ट करें</string>
+    <string name="disconnect">डिस्कनेक्ट</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="apply">लागू करें</string>
+    <string name="pairing">डिवाइस पेयर करें</string>
+    <string name="ip_hint">IP:Port (उदा. 192.168.1.100:5555)</string>
+    <string name="pair_code_hint">6-अंकों का पेयरिंग कोड</string>
+    <string name="pair_port_hint">पेयरिंग पोर्ट (उदा. 38475)</string>
+
+    <string name="connect_subtitle">Wi-Fi या USB OTG से Android डिवाइस कनेक्ट करें</string>
+    <string name="active_connections">सक्रिय कनेक्शन</string>
+    <string name="wireless_usb_connection">वायरलेस और USB कनेक्शन</string>
+    <string name="pair_with_qr">QR से पेयर करें</string>
+    <string name="pair_with_code">कोड से पेयर करें</string>
+    <string name="connect_via_usb">USB-C (OTG) से कनेक्ट करें</string>
+    <string name="recent_discovered_devices">हाल के / खोजे गए डिवाइस</string>
+    <string name="theme_button">थीम</string>
+    <string name="devices_button">डिवाइस ▾</string>
+    <string name="drawer_search_hint">अपने फोन के ऐप्स खोजें</string>
+
+    <string name="app_settings_title">ऐप थीम और भाषा</string>
+    <string name="appearance_mode">अपीयरेंस मोड</string>
+    <string name="app_language">ऐप की भाषा</string>
+    <string name="theme_personality">थीम रंग</string>
+    <string name="language_system_default">सिस्टम डिफ़ॉल्ट</string>
+    <string name="requires_android_12">Android 12+ आवश्यक</string>
+
+    <string name="tab_overview">ओवरव्यू</string>
+    <string name="tab_apps">ऐप्स</string>
+    <string name="tab_files">फ़ाइलें</string>
+    <string name="tab_processes">प्रोसेस</string>
+    <string name="tab_display">डिस्प्ले</string>
+    <string name="tab_fastboot">Fastboot</string>
+    <string name="tab_terminal">टर्मिनल</string>
+
+    <string name="device_info">डिवाइस जानकारी</string>
+    <string name="ram">RAM</string>
+    <string name="storage">स्टोरेज</string>
+    <string name="battery">बैटरी</string>
+    <string name="cpu">प्रोसेसर</string>
+
+    <string name="all_apps">सभी</string>
+    <string name="user_apps">यूज़र</string>
+    <string name="system_apps">सिस्टम</string>
+    <string name="disabled_apps">बंद</string>
+
+    <string name="remote_control">रिमोट कंट्रोल (Scrcpy)</string>
+    <string name="modify_dpi">DPI बदलें</string>
+    <string name="modify_resolution">रिज़ॉल्यूशन</string>
+    <string name="run_command">चलाएं</string>
+    <string name="clear">साफ़ करें</string>
+
+    <string name="resolution">रिज़ॉल्यूशन</string>
+    <string name="bitrate">बिटरेट</string>
+    <string name="aspect_ratio">आस्पेक्ट रेशियो</string>
+    <string name="navbar_position">नेविगेशन बार</string>
+    <string name="fullscreen">फ़ुलस्क्रीन</string>
+    <string name="screen_off_control">स्क्रीन-ऑफ़ नियंत्रण</string>
+    <string name="compatibility_mode">संगतता मोड</string>
+    <string name="auto_adjust">ऑटो एडजस्ट</string>
+    <string name="keep_original">मूल रखें</string>
+    <string name="floating">फ़्लोटिंग</string>
+    <string name="bottom">नीचे</string>
+    <string name="do_not_show">न दिखाएं</string>
+    <string name="launch_remote">कनेक्ट करें</string>
+</resources>

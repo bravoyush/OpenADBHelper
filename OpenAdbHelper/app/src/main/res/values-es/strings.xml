@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OpenADBHelper</string>
+    <string name="connect">Conectar</string>
+    <string name="disconnect">Desconectar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="apply">Aplicar</string>
+    <string name="pairing">Emparejar dispositivo</string>
+    <string name="ip_hint">IP:Puerto (ej. 192.168.1.100:5555)</string>
+    <string name="pair_code_hint">Código de 6 dígitos</string>
+    <string name="pair_port_hint">Puerto de emparejamiento (ej. 38475)</string>
+
+    <string name="connect_subtitle">Conéctate a dispositivos Android por Wi-Fi o USB OTG</string>
+    <string name="active_connections">Conexiones activas</string>
+    <string name="wireless_usb_connection">Conexión inalámbrica y USB</string>
+    <string name="pair_with_qr">Emparejar con QR</string>
+    <string name="pair_with_code">Emparejar con código</string>
+    <string name="connect_via_usb">Conectar por USB-C (OTG)</string>
+    <string name="recent_discovered_devices">Dispositivos recientes / encontrados</string>
+    <string name="theme_button">Tema</string>
+    <string name="devices_button">Dispositivos ▾</string>
+    <string name="drawer_search_hint">Buscar apps de tu teléfono</string>
+
+    <string name="app_settings_title">Tema e idioma de la app</string>
+    <string name="appearance_mode">Modo de apariencia</string>
+    <string name="app_language">Idioma de la app</string>
+    <string name="theme_personality">Personalidad del tema</string>
+    <string name="language_system_default">Predeterminado del sistema</string>
+    <string name="requires_android_12">Requiere Android 12+</string>
+
+    <string name="tab_overview">Resumen</string>
+    <string name="tab_apps">Apps</string>
+    <string name="tab_files">Archivos</string>
+    <string name="tab_processes">Procesos</string>
+    <string name="tab_display">Pantalla</string>
+    <string name="tab_fastboot">Fastboot</string>
+    <string name="tab_terminal">Terminal</string>
+
+    <string name="device_info">Info del dispositivo</string>
+    <string name="ram">RAM</string>
+    <string name="storage">Almacenamiento</string>
+    <string name="battery">Batería</string>
+    <string name="cpu">Procesador</string>
+
+    <string name="all_apps">Todas</string>
+    <string name="user_apps">Usuario</string>
+    <string name="system_apps">Sistema</string>
+    <string name="disabled_apps">Deshabilitadas</string>
+
+    <string name="remote_control">Control remoto (Scrcpy)</string>
+    <string name="modify_dpi">Modificar DPI</string>
+    <string name="modify_resolution">Resolución</string>
+    <string name="run_command">Ejecutar</string>
+    <string name="clear">Limpiar</string>
+
+    <string name="resolution">Resolución</string>
+    <string name="bitrate">Tasa de bits</string>
+    <string name="aspect_ratio">Relación de aspecto</string>
+    <string name="navbar_position">Barra de navegación</string>
+    <string name="fullscreen">Pantalla completa</string>
+    <string name="screen_off_control">Control con pantalla apagada</string>
+    <string name="compatibility_mode">Modo compatibilidad</string>
+    <string name="auto_adjust">Ajuste automático</string>
+    <string name="keep_original">Mantener original</string>
+    <string name="floating">Flotante</string>
+    <string name="bottom">Inferior</string>
+    <string name="do_not_show">No mostrar</string>
+    <string name="launch_remote">Conectar</string>
+</resources>

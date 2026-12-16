@@ -7,10 +7,12 @@ import android.graphics.drawable.GradientDrawable
 import android.os.Build
 import android.view.Gravity
 import android.view.View
+import android.widget.ArrayAdapter
 import android.widget.LinearLayout
 import android.widget.RadioButton
 import android.widget.RadioGroup
 import android.widget.ScrollView
+import android.widget.Spinner
 import android.widget.TextView
 import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatDelegate
@@ -162,14 +164,42 @@ object ThemeManager {
         val pad = (16 * dp).toInt()
         val currentNight = getNightMode(activity)
         val currentColor = getColorTheme(activity)
+        val currentLanguage = LanguageManager.getSelectedLanguage(activity)
 
         val root = LinearLayout(activity).apply {
             orientation = LinearLayout.VERTICAL
             setPadding(pad, pad, pad, pad)
         }
 
+        val tvLangTitle = TextView(activity).apply {
+            text = activity.getString(R.string.app_language)
+            textSize = 14f
+            setTypeface(null, android.graphics.Typeface.BOLD)
+            setPadding(0, 0, 0, (6 * dp).toInt())
+        }
+        root.addView(tvLangTitle)
+
+        val languages = LanguageManager.AppLanguage.values()
+        val langLabels = languages.map { lang ->
+            if (lang == LanguageManager.AppLanguage.SYSTEM) {
+                activity.getString(R.string.language_system_default)
+            } else {
+                lang.nativeLabel
+            }
+        }
+        val spinnerLang = Spinner(activity).apply {
+            adapter = ArrayAdapter(activity, android.R.layout.simple_spinner_dropdown_item, langLabels)
+            setSelection(languages.indexOf(currentLanguage).coerceAtLeast(0))
+            val lp = LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT,
+                LinearLayout.LayoutParams.WRAP_CONTENT
+            ).apply { bottomMargin = (14 * dp).toInt() }
+            layoutParams = lp
+        }
+        root.addView(spinnerLang)
+
         val tvModeTitle = TextView(activity).apply {
-            text = "Appearance Mode"
+            text = activity.getString(R.string.appearance_mode)
             textSize = 14f
             setTypeface(null, android.graphics.Typeface.BOLD)
             setPadding(0, 0, 0, (8 * dp).toInt())
@@ -193,7 +223,7 @@ object ThemeManager {
         root.addView(rgNight)
 
         val tvColorTitle = TextView(activity).apply {
-            text = "Theme Personality"
+            text = activity.getString(R.string.theme_personality)
             textSize = 14f
             setTypeface(null, android.graphics.Typeface.BOLD)
             setPadding(0, (16 * dp).toInt(), 0, (8 * dp).toInt())
@@ -257,7 +287,7 @@ object ThemeManager {
                 setTypeface(null, android.graphics.Typeface.BOLD)
             })
             textCol.addView(TextView(activity).apply {
-                text = if (enabled) pref.subtitle else "Requires Android 12+"
+                text = if (enabled) pref.subtitle else activity.getString(R.string.requires_android_12)
                 textSize = 11f
                 alpha = 0.75f
             })
@@ -277,14 +307,18 @@ object ThemeManager {
         val scroll = ScrollView(activity).apply { addView(root) }
 
         AlertDialog.Builder(activity)
-            .setTitle("App Theme & Personality")
+            .setTitle(R.string.app_settings_title)
             .setView(scroll)
-            .setNegativeButton("Cancel", null)
-            .setPositiveButton("Apply") { _, _ ->
+            .setNegativeButton(R.string.cancel, null)
+            .setPositiveButton(R.string.apply) { _, _ ->
                 val checkedRb = rgNight.findViewById<RadioButton>(rgNight.checkedRadioButtonId)
                 val chosenNight = (checkedRb?.tag as? NightModePref) ?: currentNight
+                val chosenLang = languages.getOrNull(spinnerLang.selectedItemPosition) ?: currentLanguage
                 setNightMode(activity, chosenNight)
                 setColorTheme(activity, selectedColor)
+                if (chosenLang != currentLanguage) {
+                    LanguageManager.setLanguage(activity, chosenLang)
+                }
                 activity.recreate()
             }
             .show()

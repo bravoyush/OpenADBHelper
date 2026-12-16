@@ -3,10 +3,31 @@
     <string name="app_name">OpenADBHelper</string>
     <string name="connect">Connect</string>
     <string name="disconnect">Disconnect</string>
+    <string name="cancel">Cancel</string>
+    <string name="apply">Apply</string>
     <string name="pairing">Pair Device</string>
     <string name="ip_hint">IP:Port (e.g. 192.168.1.100:5555)</string>
     <string name="pair_code_hint">6-digit pairing code</string>
     <string name="pair_port_hint">Pairing port (e.g. 38475)</string>
+
+    <string name="connect_subtitle">Connect to Android devices via Wi-Fi or USB OTG</string>
+    <string name="active_connections">Active Connections</string>
+    <string name="wireless_usb_connection">Wireless &amp; USB Connection</string>
+    <string name="pair_with_qr">Pair with QR</string>
+    <string name="pair_with_code">Pair with Code</string>
+    <string name="connect_via_usb">Connect via USB-C (OTG)</string>
+    <string name="recent_discovered_devices">Recent / Discovered Devices</string>
+    <string name="theme_button">Theme</string>
+    <string name="devices_button">Devices ▾</string>
+    <string name="drawer_search_hint">Search apps from your phone</string>
+
+    <string name="app_settings_title">App Theme &amp; Language</string>
+    <string name="appearance_mode">Appearance Mode</string>
+    <string name="app_language">App Language</string>
+    <string name="theme_personality">Theme Personality</string>
+    <string name="language_system_default">System Default</string>
+    <string name="requires_android_12">Requires Android 12+</string>
+
     <string name="tab_overview">Overview</string>
     <string name="tab_apps">Apps</string>
     <string name="tab_files">Files</string>
@@ -14,24 +35,24 @@
     <string name="tab_display">Display</string>
     <string name="tab_fastboot">Fastboot</string>
     <string name="tab_terminal">Terminal</string>
-    
+
     <string name="device_info">Device Info</string>
     <string name="ram">RAM</string>
     <string name="storage">Storage</string>
     <string name="battery">Battery</string>
     <string name="cpu">Processor</string>
-    
+
     <string name="all_apps">All</string>
     <string name="user_apps">User</string>
     <string name="system_apps">System</string>
     <string name="disabled_apps">Disabled</string>
-    
+
     <string name="remote_control">Remote Control (Scrcpy)</string>
     <string name="modify_dpi">Modify DPI</string>
     <string name="modify_resolution">Resolution</string>
     <string name="run_command">Run</string>
     <string name="clear">Clear</string>
-    
+
     <string name="resolution">Resolution</string>
     <string name="bitrate">Bitrate</string>
     <string name="aspect_ratio">Aspect Ratio</string>

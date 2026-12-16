@@ -5,6 +5,7 @@ import android.app.Application
 import android.content.Context
 import android.os.Bundle
 import com.github.adbhelper.engine.AdbEngine
+import com.github.adbhelper.engine.LanguageManager
 import com.github.adbhelper.engine.ThemeManager
 import java.io.File
 import java.io.FileOutputStream
@@ -14,6 +15,7 @@ class AdbHelperApplication : Application() {
     override fun onCreate() {
         super.onCreate()
         instance = this
+        LanguageManager.applySavedLanguage(this)
         ThemeManager.applySavedNightMode(this)
         registerActivityLifecycleCallbacks(object : ActivityLifecycleCallbacks {
             override fun onActivityPreCreated(activity: Activity, savedInstanceState: Bundle?) {

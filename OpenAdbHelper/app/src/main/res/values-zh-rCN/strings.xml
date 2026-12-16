@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OpenADBHelper</string>
+    <string name="connect">连接</string>
+    <string name="disconnect">断开</string>
+    <string name="cancel">取消</string>
+    <string name="apply">应用</string>
+    <string name="pairing">配对设备</string>
+    <string name="ip_hint">IP:端口 (例如 192.168.1.100:5555)</string>
+    <string name="pair_code_hint">6位配对码</string>
+    <string name="pair_port_hint">配对端口 (例如 38475)</string>
+
+    <string name="connect_subtitle">通过 Wi-Fi 或 USB OTG 连接 Android 设备</string>
+    <string name="active_connections">活动连接</string>
+    <string name="wireless_usb_connection">无线与 USB 连接</string>
+    <string name="pair_with_qr">扫码配对</string>
+    <string name="pair_with_code">配对码配对</string>
+    <string name="connect_via_usb">通过 USB-C (OTG) 连接</string>
+    <string name="recent_discovered_devices">最近 / 已发现的设备</string>
+    <string name="theme_button">主题</string>
+    <string name="devices_button">设备 ▾</string>
+    <string name="drawer_search_hint">搜索手机上的应用</string>
+
+    <string name="app_settings_title">应用主题与语言</string>
+    <string name="appearance_mode">外观模式</string>
+    <string name="app_language">应用语言</string>
+    <string name="theme_personality">主题配色</string>
+    <string name="language_system_default">跟随系统</string>
+    <string name="requires_android_12">需要 Android 12+</string>
+
+    <string name="tab_overview">概览</string>
+    <string name="tab_apps">应用</string>
+    <string name="tab_files">文件</string>
+    <string name="tab_processes">进程</string>
+    <string name="tab_display">显示</string>
+    <string name="tab_fastboot">Fastboot</string>
+    <string name="tab_terminal">终端</string>
+
+    <string name="device_info">设备信息</string>
+    <string name="ram">运行内存</string>
+    <string name="storage">存储空间</string>
+    <string name="battery">电池</string>
+    <string name="cpu">处理器</string>
+
+    <string name="all_apps">全部</string>
+    <string name="user_apps">用户应用</string>
+    <string name="system_apps">系统应用</string>
+    <string name="disabled_apps">已停用</string>
+
+    <string name="remote_control">远程控制 (Scrcpy)</string>
+    <string name="modify_dpi">修改 DPI</string>
+    <string name="modify_resolution">分辨率</string>
+    <string name="run_command">运行</string>
+    <string name="clear">清除</string>
+
+    <string name="resolution">分辨率</string>
+    <string name="bitrate">码率</string>
+    <string name="aspect_ratio">宽高比</string>
+    <string name="navbar_position">导航栏</string>
+    <string name="fullscreen">全屏</string>
+    <string name="screen_off_control">熄屏控制</string>
+    <string name="compatibility_mode">兼容模式</string>
+    <string name="auto_adjust">自动调整</string>
+    <string name="keep_original">保持原始</string>
+    <string name="floating">悬浮</string>
+    <string name="bottom">底部</string>
+    <string name="do_not_show">不显示</string>
+    <string name="launch_remote">连接</string>
+</resources>

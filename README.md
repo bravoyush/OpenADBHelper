@@ -28,6 +28,7 @@ Normal users can download the latest APK directly from **[GitHub Releases](https
 - **One UI Pill & DeX-Style Overlay**: Minimal pill handle with pop-up controls, toggleable traditional title bar, 4-corner & 4-edge ghost-outline resizing, edge/corner snapping, screen off/on toggle, and dead-center wake/unlock prompt.
 - **Phone App Drawer**: Dedicated **App Drawer** launcher shortcut (`PhoneAppsDrawerShortcut`) with independent per-app launch profiles (Flex Mode on by default) and auto-reconnect.
 - **Themes**: Auto / Dark / Light modes, Material You dynamic colors (Android 12+), and built-in color presets.
+- **Multi-Language Support**: System Default (follows device language) plus in-app switching across English, 简体中文 (Chinese), Español (Spanish), हिन्दी (Hindi), 日本語 (Japanese), and Français (French).
 - **External Integration API**: Exported `StreamLaunchActivity` (`adbhelper://stream`, `adbhelper://drawer`), `StreamControlReceiver` broadcasts, and read-only `AdbHelperProvider` (`content://com.github.adbhelper.provider/...`).
 
 ## Building

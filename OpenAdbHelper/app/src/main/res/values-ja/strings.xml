@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OpenADBHelper</string>
+    <string name="connect">接続</string>
+    <string name="disconnect">切断</string>
+    <string name="cancel">キャンセル</string>
+    <string name="apply">適用</string>
+    <string name="pairing">デバイスをペアリング</string>
+    <string name="ip_hint">IP:ポート (例: 192.168.1.100:5555)</string>
+    <string name="pair_code_hint">6桁のペアリングコード</string>
+    <string name="pair_port_hint">ペアリングポート (例: 38475)</string>
+
+    <string name="connect_subtitle">Wi-Fi または USB OTG 経由で Android デバイスに接続</string>
+    <string name="active_connections">アクティブな接続</string>
+    <string name="wireless_usb_connection">ワイヤレス＆USB接続</string>
+    <string name="pair_with_qr">QRでペアリング</string>
+    <string name="pair_with_code">コードでペアリング</string>
+    <string name="connect_via_usb">USB-C (OTG) で接続</string>
+    <string name="recent_discovered_devices">最近 / 検出されたデバイス</string>
+    <string name="theme_button">テーマ</string>
+    <string name="devices_button">デバイス ▾</string>
+    <string name="drawer_search_hint">スマホのアプリを検索</string>
+
+    <string name="app_settings_title">テーマと言語</string>
+    <string name="appearance_mode">外観モード</string>
+    <string name="app_language">アプリの言語</string>
+    <string name="theme_personality">テーマカラー</string>
+    <string name="language_system_default">システムデフォルト</string>
+    <string name="requires_android_12">Android 12以上が必要</string>
+
+    <string name="tab_overview">概要</string>
+    <string name="tab_apps">アプリ</string>
+    <string name="tab_files">ファイル</string>
+    <string name="tab_processes">プロセス</string>
+    <string name="tab_display">ディスプレイ</string>
+    <string name="tab_fastboot">Fastboot</string>
+    <string name="tab_terminal">ターミナル</string>
+
+    <string name="device_info">デバイス情報</string>
+    <string name="ram">メモリ</string>
+    <string name="storage">ストレージ</string>
+    <string name="battery">バッテリー</string>
+    <string name="cpu">プロセッサ</string>
+
+    <string name="all_apps">すべて</string>
+    <string name="user_apps">ユーザー</string>
+    <string name="system_apps">システム</string>
+    <string name="disabled_apps">無効</string>
+
+    <string name="remote_control">リモート操作 (Scrcpy)</string>
+    <string name="modify_dpi">DPI変更</string>
+    <string name="modify_resolution">解像度</string>
+    <string name="run_command">実行</string>
+    <string name="clear">クリア</string>
+
+    <string name="resolution">解像度</string>
+    <string name="bitrate">ビットレート</string>
+    <string name="aspect_ratio">アスペクト比</string>
+    <string name="navbar_position">ナビゲーションバー</string>
+    <string name="fullscreen">フルスクリーン</string>
+    <string name="screen_off_control">画面オフ操作</string>
+    <string name="compatibility_mode">互換モード</string>
+    <string name="auto_adjust">自動調整</string>
+    <string name="keep_original">元のまま維持</string>
+    <string name="floating">フローティング</string>
+    <string name="bottom">下部</string>
+    <string name="do_not_show">非表示</string>
+    <string name="launch_remote">接続</string>
+</resources>

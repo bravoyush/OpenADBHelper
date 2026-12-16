@@ -25,7 +25,17 @@ import kotlinx.coroutines.withContext
 class MainActivity : AppCompatActivity() {
 
     private lateinit var binding: ActivityMainBinding
-    private val tabTitles = arrayOf("Overview", "Apps", "Files", "Processes", "Display", "Fastboot", "Terminal")
+    private val tabTitles by lazy {
+        arrayOf(
+            getString(R.string.tab_overview),
+            getString(R.string.tab_apps),
+            getString(R.string.tab_files),
+            getString(R.string.tab_processes),
+            getString(R.string.tab_display),
+            getString(R.string.tab_fastboot),
+            getString(R.string.tab_terminal)
+        )
+    }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         com.github.adbhelper.engine.ThemeManager.applyToActivity(this)
